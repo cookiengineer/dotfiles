@@ -411,6 +411,7 @@
 
 # Software / Development / IDEs
 
+- [gitcraft](https://github.com/MystifiedSky/GitCraft)
 - [helix](https://github.com/helix-editor/helix)
 - [vscodium](https://github.com/VSCodium/vscodium)
 - [devtool plus plugin](https://github.com/fuzionix/devtool-plus)
@@ -419,7 +420,7 @@
 # Software / Development / Terminals
 
 - [boo multiplexer](https://github.com/coder/boo)
-- [ghostty](https://github.com/coder/ghostty)
+- [ghostty](https://github.com/ghostty-org/ghostty)
 - [kitty](https://github.com/kovidgoyal/kitty)
 
 # Software / Development / VIM

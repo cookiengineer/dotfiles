@@ -5,14 +5,18 @@
 
 - [E-Mail CSS CSRF](https://portswigger.net/research/css-the-bomb-inside-your-inbox)
 
-# Write-Ups / Cyber Security / Web / JS
+# Write-Ups / Cyber Security / Web / Java
+
+- [Java4Shell](https://calif.io/java4shell)
+
+# Write-Ups / Cyber Security / Web / JavaScript
 
 - [Generating Strings without Parentheses in JavaScript](https://blog.ikaes.de/generating-strings-without-parentheses-in-javascript/)
 
 # Write-Ups / Cyber Security / Web / PHP2Shell
 
 - [Picking Apart PHP2Shell](https://andrewmohawk.com/2026/10/26/picking-apart-php2shell/)
-- [PHP2Shell Deep Dive](https://djad04.github.io/php2shell-deep-dive/)
+- [PHP2Shell Deep Dive](https://github.com/djad04/php2shell-deep-dive)
 
 # Write-Ups / Cyber Security / Linux
 

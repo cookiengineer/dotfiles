@@ -48,6 +48,10 @@
 
 - [Input Leap KVM Software](https://github.com/input-leap/input-leap)
 
+# Hardware / nRFBox
+
+- [nRFBox](https://github.com/cifertech/nrfbox)
+
 # Hardware / Realtek Wi-Fi Cards
 
 - [rtw88 linux driver](https://github.com/lwfinger/rtw88)

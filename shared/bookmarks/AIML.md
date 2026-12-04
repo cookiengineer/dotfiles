@@ -144,6 +144,12 @@
 
 - [Time Series Lean Notation](https://github.com/turboline-ai/tsln-golang)
 
+# AIML / LLM / Gateways
+
+- [AgentTrace](https://github.com/aymane-amounas/agenttrace)
+- [Magpie](https://github.com/yetone/magpie)
+- [NuGuard](https://github.com/NuGuardAI/nuguard)
+
 # AIML / LLM / Harnesses
 
 - [AgentBox](https://github.com/savannahfeder/agentbox)
@@ -209,11 +215,9 @@ Stable Diffusion:
 - [mark3labs MCP implementation](https://github.com/mark3labs/mcp-go)
 - [Responsible Vibe MCP](https://github.com/mrsimpson/responsible-vibe-mcp)
 
-# AIML / LLM / Gateways
+# AIML / LLM / Orchestrators
 
-- [AgentTrace](https://github.com/aymane-amounas/agenttrace)
-- [Magpie](https://github.com/yetone/magpie)
-- [NuGuard](https://github.com/NuGuardAI/nuguard)
+- [novadeck](https://github.com/novadeck-org/novadeck)
 
 # AIML / LLM / Summarization
 

@@ -192,6 +192,10 @@
 - [canvas Cairo bindings](https://github.com/tdewolff/canvas)
 - [DarwinKit Mac bindings](https://github.com/progrium/darwinkit)
 
+# Development / Golang / IDE
+
+- [gocode autocompletion](https://github.com/nsf/gocode)
+
 # Development / Golang / Media
 
 - [ff ffmpeg bindings](https://github.com/ernado/ff)
@@ -251,6 +255,7 @@
 - [ImGui](https://github.com/ocornut/imgui)
 - [ImGui Go Bindings](https://github.com/nitrix/imgui-go)
 - [fyne UI](https://github.com/fyne-io/fyne)
+- [Shirei UI](https://github.com/hasenj/go-shirei)
 - [wails webview](https://wails.io/docs/gettingstarted/development/)
 
 # Development / Golang / Search
@@ -310,6 +315,10 @@
 - [ChartGPU](https://github.com/ChartGPU/ChartGPU)
 - [Shadcn UI](https://github.com/shadcn-ui/ui)
 - [Shadcn UI Components](https://github.com/shadcn-ui/ui/tree/main/apps/www/components)
+
+# Development / Web Debugging
+
+- [Akev HTTP Proxy](https://github.com/akevdev/akev)
 
 # Development / Web Compatibility
 
