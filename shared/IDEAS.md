@@ -1,4 +1,35 @@
 
+# Wi-Fi Map
+
+- [ ] Wardriving, but as a realtime map
+- [ ] Use infiltrator codebase as a start
+- [ ] GTK views/details/sidepanes
+- [ ] OpenStreetMap downloads of tiles
+- [ ] Backport MOBAC for atlas generation
+
+# Qwen Reasoning School
+
+- [ ] GUI that allows to share torrents of reasoning datasets
+- [ ] Make announce list centralized so you can advertise it
+- [ ] Share reasoning traces, distillation traces, training data
+- [ ] Share model snapshots, and GGUF files
+
+# BIOS Reverse Engineering SDK
+
+- [ ] Harness for liberating devices from proprietary BIOSes
+- [ ] UART and CH341a support via tools/maybe MCP
+- [ ] Rewrite classical tools, and make them spec based
+- [ ] Map assembly branches to instruction sets and pinouts
+- [ ] Backport Libreboot to T480, and reverse the thunderbolt controller blob
+
+# Open Forensics Suite for Android
+
+- [ ] Reimplement cellebrite in Go
+- [ ] Make this tool a scraper/decoder/decrypter
+- [ ] Implement typical exploits that cellebrite uses,
+      but to verify whether a device is actually secure or not.
+- [ ] Use adb for file transfer support
+
 # Data Badger
 
 - [ ] Step 1: Select dataset/files

@@ -44,6 +44,10 @@
 
 - [LG OmniDrive](https://github.com/RibShark/OmniDrive)
 
+# Hardware / LIDAR
+
+- [USB LIDAR VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
+
 # Hardware / KVM
 
 - [Input Leap KVM Software](https://github.com/input-leap/input-leap)
