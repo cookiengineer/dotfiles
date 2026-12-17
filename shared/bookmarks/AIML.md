@@ -154,6 +154,7 @@
 
 - [AgentBox](https://github.com/savannahfeder/agentbox)
 - [ARTEX](https://github.com/BaaRai/ARTEX)
+- [LocalCode](https://github.com/mjwsolo/localcode)
 - [OpenCode](https://github.com/anomalyco/opencode)
 - [DeepSeek Reasonix](https://github.com/esengine/DeepSeek-Reasonix)
 - [Strix](https://github.com/usestrix/strix)

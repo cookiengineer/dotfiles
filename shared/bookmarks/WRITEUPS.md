@@ -1,9 +1,16 @@
 
 # Write-Ups
 
+# Write-Ups / Cyber Defense / LLMs
+
+- [GitLab Prompt Injection](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+
 # Write-Ups / Cyber Security / Web
 
 - [E-Mail CSS CSRF](https://portswigger.net/research/css-the-bomb-inside-your-inbox)
+- [Apache H2Hoodwink](https://www.h2oodwink.com/)
+- [NemesIIS CVE-2026-142748](https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/)
+- [IIS CVE-2026-105519](https://equixly.com/blog/2026/12/11/cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules/)
 
 # Write-Ups / Cyber Security / Web / Java
 
@@ -12,6 +19,10 @@
 # Write-Ups / Cyber Security / Web / JavaScript
 
 - [Generating Strings without Parentheses in JavaScript](https://blog.ikaes.de/generating-strings-without-parentheses-in-javascript/)
+
+# Write-Ups / Cyber Security / Web / Malvertisement
+
+- [Uncovering WebLoc](https://citizenlab.ca/research/analysis-of-penlinks-ad-based-geolocation-surveillance-tech/)
 
 # Write-Ups / Cyber Security / Web / PHP2Shell
 
@@ -23,6 +34,8 @@
 - [CVE-2026-43456](https://thecybersecguru.com/exploits/cve-2026-43456-linux-kernel-zero-day/)
 - [memfd fileless execution](https://www.elastic.co/security-labs/threat-command/memfd-create-linux-fileless-execution)
 - [Picking apart PHP2Shell](https://andrewmohawk.com/2026/10/26/picking-apart-php2shell/)
+- [usb2shell](https://usb2shell.com/)
+- [usb2shell-check.sh](https://usb2shell.com/tools/usb2shell-check.sh)
 
 # Write-Ups / Cyber Security / TOR
 

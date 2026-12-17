@@ -61,6 +61,8 @@
 # Cybersecurity / Blueteam / Forensics
 
 - [Deda document dotcode tools](https://github.com/dfd-tud/deda)
+- [Detonator](https://github.com/dobin/detonator)
+- [DetonatorAgent](https://github.com/dobin/DetonatorAgent)
 - [Sigma CLI](https://github.com/SigmaHQ/sigma-cli)
 
 # Cybersecurity / Blueteam / Forensics / Android
@@ -144,6 +146,8 @@
 
 # Cybersecurity / Blueteam / SIEM and SOAR
 
+- [AISOC](https://github.com/beenuar/AiSOC)
+- [Rustinel](https://github.com/Karib0u/rustinel)
 - [Wazuh XDR](https://github.com/wazuh/wazuh)
 
 # Cybersecurity / Blueteam / Specifications

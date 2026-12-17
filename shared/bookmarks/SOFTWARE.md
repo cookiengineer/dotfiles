@@ -32,6 +32,10 @@
 
 - [APKLab](https://github.com/APKLab/APKLab)
 
+# Software / Android / Emulator
+
+- [Android Translation Layer](https://github.com/android_translation_layer/android_translation_layer)
+
 # Software / Authentication
 
 - [Authentik IAM](https://github.com/goauthentik/authentik)
@@ -106,6 +110,7 @@
 # Software / Document Management
 
 - [NAPS2 Document Scanner](https://github.com/cyanfish/naps2)
+- [weavon Document Converter](https://github.com/weavon/weavon)
 
 # Software / Document Management Systems
 
